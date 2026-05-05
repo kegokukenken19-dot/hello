@@ -1,1 +1,1 @@
-cafe-hp-mock
+CAFE-HP-MOCK
